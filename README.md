@@ -1,5 +1,7 @@
 # AI Token Price MCP server
 
+[![aitokenprice/aitokenprice-mcp MCP server](https://glama.ai/mcp/servers/aitokenprice/aitokenprice-mcp/badges/score.svg)](https://glama.ai/mcp/servers/aitokenprice/aitokenprice-mcp)
+
 Live AI model API prices inside your coding assistant. Ask Claude Code, Cursor or any MCP client "what does GPT-6.2 Sol cost?" or "what's the cheapest model scoring 160 or more?" and get the current price, the date it was checked and the source.
 
 Prices come from [AI Token Price](https://aitokenprice.com), where every price is checked on the provider's own pricing page. The data is free under CC BY 4.0; the server's code is MIT.
