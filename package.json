@@ -1,17 +1,18 @@
 {
   "name": "aitokenprice-mcp",
-  "version": "1.0.0",
-  "description": "MCP server with live AI model API prices (input, output and cached per 1M tokens) from aitokenprice.com, for Claude Code, Cursor and other MCP clients.",
+  "mcpName": "io.github.aitokenprice/aitokenprice-mcp",
+  "version": "1.1.0",
+  "description": "MCP server with live AI model API prices and open-weight local GPU/Mac speed, VRAM and Epoch capability estimates from aitokenprice.com.",
   "bin": { "aitokenprice-mcp": "index.js" },
   "main": "index.js",
   "files": ["index.js", "README.md", "LICENSE"],
   "engines": { "node": ">=18" },
   "scripts": { "test": "node test.js" },
-  "keywords": ["mcp", "model-context-protocol", "llm", "pricing", "ai", "tokens", "claude", "openai", "gemini"],
+  "keywords": ["mcp", "model-context-protocol", "llm", "pricing", "ai", "tokens", "local-llm", "open-weights", "vram", "claude", "openai", "gemini"],
   "homepage": "https://aitokenprice.com/data",
   "repository": {
     "type": "git",
-    "url": "https://github.com/aitokenprice/aitokenprice-mcp"
+    "url": "git+https://github.com/aitokenprice/aitokenprice-mcp.git"
   },
   "license": "MIT"
 }
